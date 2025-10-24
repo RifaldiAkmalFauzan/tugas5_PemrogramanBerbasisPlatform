@@ -1,0 +1,11 @@
+{
+  "java.project.sourcePaths": [
+    "doc.txt/src",
+    "doc.txt",
+    "doc.core/src",
+    "doc.core",
+    "doc.app/src",
+    "doc.app"
+  ],
+  "java.debug.settings.onBuildFailureProceed": true
+}
